@@ -32,3 +32,5 @@ No fabricated ratings, no hidden FAQ markup, and no fake review fields. Keep eve
 ## License
 
 [MIT](LICENSE)
+
+**Skill Registry Listing:** [SkillsDirectory (Grade A, 100/100)](https://www.skillsdirectory.com/skills/verpeak-ai-search-readiness)
