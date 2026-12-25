@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example SaaS",
+      "url": "https://example.com",
+      "description": "One-sentence factual description of what the software does.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "City",
+        "addressRegion": "Region",
+        "postalCode": "00000",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@example.com"
+      },
+      "sameAs": [
+        "https://github.com/example",
+        "https://www.linkedin.com/company/example"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Example SaaS",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://example.com",
+      "provider": { "@id": "https://example.com/#organization" },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://example.com/pricing"
+        },
+        {
+          "@type": "Offer",
+          "name": "Starter",
+          "price": "99",
+          "priceCurrency": "USD",
+          "url": "https://example.com/pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99",
+            "priceCurrency": "USD",
+            "unitText": "MONTH"
+          }
+        }
+      ]
+    }
+  ]
+}

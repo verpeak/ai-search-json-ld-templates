@@ -1,0 +1,29 @@
+# Explicit AI crawler allow groups (RFC 9309).
+# Important: a crawler that matches its own User-agent group ignores User-agent: *.
+# Always repeat your private Disallow rules inside the named AI crawler group.
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /admin/
+Disallow: /settings/
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /admin/
+Disallow: /settings/
+
+Sitemap: https://example.com/sitemap.xml
