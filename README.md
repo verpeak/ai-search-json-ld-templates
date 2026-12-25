@@ -4,6 +4,8 @@ Copy-paste, vendor-neutral starter templates for making websites readable by AI 
 
 No fabricated ratings, no hidden FAQ markup, and no fake review fields. Keep every JSON-LD and Markdown value synchronized with visible page HTML.
 
+[Deutsch (README.de.md)](README.de.md)
+
 ## Included Files
 
 - [`templates/saas-software-application.json`](templates/saas-software-application.json): `Organization` + `SoftwareApplication` + `Offer` `@graph` JSON-LD for SaaS homepages and pricing pages
