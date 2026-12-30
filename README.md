@@ -1,6 +1,6 @@
 # AI Search, GEO & Crawler Readiness Templates (MIT)
 
-Copy-paste, vendor-neutral starter templates for making websites readable by AI search engines, shopping agents, and coding assistants. Built and maintained by [Verpeak](https://verpeak.com) after scanning [100 brands, 15 GEO vendors, and 25 Indian D2C brands and agencies](https://github.com/verpeak/ai-crawlers-benchmark-2026).
+Copy-paste, vendor-neutral starter templates for making websites readable by AI search engines, shopping agents, and coding assistants. Built and maintained by [Verpeak](https://verpeak.com?utm_source=github&utm_medium=readme&utm_campaign=github-jsonld-templates) after scanning [100 brands, 15 GEO vendors, and 25 Indian D2C brands and agencies](https://github.com/verpeak/ai-crawlers-benchmark-2026).
 
 No fabricated ratings, no hidden FAQ markup, and no fake review fields. Keep every JSON-LD and Markdown value synchronized with visible page HTML.
 
@@ -23,11 +23,11 @@ No fabricated ratings, no hidden FAQ markup, and no fake review fields. Keep eve
 
 ## Free Validation Tools (No Login)
 
-- Check 42 AI crawlers, `robots.txt`, and HTTP `403`/`429` WAF blocks: [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker)
-- Validate JSON-LD schema: [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker)
-- Validate `/pricing.md`: [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator)
-- Build `/llms.txt`: [verpeak.com/tools/llms-txt-generator](https://verpeak.com/tools/llms-txt-generator)
-- Full JSON-LD guide: [verpeak.com/blog/json-ld-schema-for-ai-search](https://verpeak.com/blog/json-ld-schema-for-ai-search)
+- Check 42 AI crawlers, `robots.txt`, and HTTP `403`/`429` WAF blocks: [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker?utm_source=github&utm_medium=readme&utm_campaign=github-jsonld-templates)
+- Validate JSON-LD schema: [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker?utm_source=github&utm_medium=readme&utm_campaign=github-jsonld-templates)
+- Validate `/pricing.md`: [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator?utm_source=github&utm_medium=readme&utm_campaign=github-jsonld-templates)
+- Build `/llms.txt`: [verpeak.com/tools/llms-txt-generator](https://verpeak.com/tools/llms-txt-generator?utm_source=github&utm_medium=readme&utm_campaign=github-jsonld-templates)
+- Full JSON-LD guide: [verpeak.com/blog/json-ld-schema-for-ai-search](https://verpeak.com/blog/json-ld-schema-for-ai-search?utm_source=github&utm_medium=readme&utm_campaign=github-jsonld-templates)
 
 ## License
 
